@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="1" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-09T12:11:55 IST" name="Default suite" finished-at="2026-04-09T12:12:35 IST" duration-ms="39423">
+    <groups>
+      <group name="regrssion">
+        <method signature="TC_001.Leads_001()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" name="Leads_001" class="testCaseRepo.TC_001"/>
+      </group> <!-- regrssion -->
+    </groups>
+    <test started-at="2026-04-09T12:11:55 IST" name="Default test" finished-at="2026-04-09T12:12:35 IST" duration-ms="39423">
+      <class name="testCaseRepo.TC_001">
+        <test-method is-config="true" signature="bsConfing()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:11:55 IST" name="bsConfing" finished-at="2026-04-09T12:11:55 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfing -->
+        <test-method is-config="true" signature="bcConfig(java.lang.String)[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:11:56 IST" name="bcConfig" finished-at="2026-04-09T12:11:59 IST" duration-ms="2731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bcConfig -->
+        <test-method is-config="true" signature="bmConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:11:59 IST" name="bmConfig" finished-at="2026-04-09T12:12:02 IST" duration-ms="3741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfig -->
+        <test-method retried="true" signature="Leads_001()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:02 IST" name="Leads_001" finished-at="2026-04-09T12:12:10 IST" duration-ms="7950" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCaseRepo.TC_001.Leads_001(TC_001.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Leads_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:10 IST" name="amConfig" finished-at="2026-04-09T12:12:12 IST" duration-ms="1561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="bmConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:12 IST" name="bmConfig" finished-at="2026-04-09T12:12:15 IST" duration-ms="2929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfig -->
+        <test-method signature="Leads_001()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:15 IST" name="Leads_001" finished-at="2026-04-09T12:12:33 IST" duration-ms="18328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Leads_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:33 IST" name="amConfig" finished-at="2026-04-09T12:12:35 IST" duration-ms="1484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:35 IST" name="acConfig" finished-at="2026-04-09T12:12:35 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
+        <test-method is-config="true" signature="asConfig()[pri:0, instance:testCaseRepo.TC_001@305b7c14]" started-at="2026-04-09T12:12:35 IST" name="asConfig" finished-at="2026-04-09T12:12:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- asConfig -->
+      </class> <!-- testCaseRepo.TC_001 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
